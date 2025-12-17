@@ -54,7 +54,7 @@ public class LibraryApp {
     }
 
     private void printMenu() {
-        System.out.println("\n1. Print all books");
+        System.out.println("1. Print all books");
         System.out.println("2. Add new book");
         System.out.println("3. Search books by title");
         System.out.println("4. Borrow a book");
